@@ -347,7 +347,7 @@ const portfolioData = {
     {
       title: "ゲームクリエイター甲子園2025応募",
       date: "2025/11/06",
-      image: "images/Ikejigo_Title.png",
+      image: "images/IkeJigo_Title.png",
       description: "ゲームクリエイター甲子園2025に「いっけなーい地獄地獄~巨人JKの鬼畜通学路~」を応募しました。",
       result: "結果は落選でしたが、限られた時間の中で面白く作ることを考えてできたと思います。"
     },
