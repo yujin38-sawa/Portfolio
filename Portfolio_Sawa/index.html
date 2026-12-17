@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="description" content="ゲームプログラマーを目指す制作者のポートフォリオサイトです。">
+  <title>Portfolio | 一匙悠</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="ページの先頭へ">一匙悠<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="global-nav" id="global-nav" aria-label="メインナビゲーション">
+        <a href="#profile">PROFILE</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#games">GAMES</a>
+        <a href="#activities">ACTIVITIES</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-label="ポートフォリオの紹介">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-kicker">GAME PROGRAMMER PORTFOLIO</p>
+        <h1>一匙悠</h1>
+        <p class="hero-copy">「面白い」を創造する。</p>
+        <a class="hero-link" href="#games">作品を見る <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-scroll" aria-hidden="true"><span></span>SCROLL</div>
+    </section>
+
+    <div class="page-shell">
+      <section class="section profile-section" id="profile">
+        <div class="section-heading">
+          <div><p class="section-kicker">01 / INTRODUCTION</p><h2>PROFILE</h2></div>
+          <p class="section-jp">自己紹介</p>
+        </div>
+        <div class="profile-panel panel">
+          <div class="profile-main">
+            <img class="profile-avatar" src="images/Hitosa_Icon.jpg" alt="プロフィール画像のサンプル">
+            <div class="profile-bio">
+              <h3>澤 優仁 <span>（一匙悠）</span></h3>
+              <dl class="profile-facts">
+                <div><dt>学校</dt><dd>北海道ハイテクノロジー専門学校</dd></div>
+                <div><dt>学科</dt><dd>ITメディア学科</dd></div>
+                <div><dt>専攻</dt><dd>ゲームクリエイター専攻</dd></div>
+                <div><dt>学年</dt><dd>2年生</dd></div>
+                <div><dt>卒業予定</dt><dd>2028年3月</dd></div>
+              </dl>
+            </div>
+            <div class="profile-message">
+              <span class="eyebrow">ABOUT ME</span>
+              <p>ゲームを作ることも遊ぶことも好きな、ゲーム業界への就職を目指す学生です。</p>
+              <p>主にUnityを使ってゲームを制作しており、なるべくコードだけで完結できるようにしつつ、柔軟な変更ができるような設計にするよう心掛けています。</p>
+              <p>声優に詳しく、最近は漫画などを見て、このキャラはこの声が合いそうだなと考えることがマイブームです。</p>
+            </div>
+          </div>
+
+          <div class="profile-tags">
+            <div class="tag-group">
+              <h3><span class="mini-bar"></span>使用経験のある言語</h3>
+              <div class="tag-list">
+                <span>C#</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+            <div class="tag-group">
+              <h3><span class="mini-bar"></span>使用経験のあるツール</h3>
+              <div class="tag-list">
+                <span>Unity</span><span>Unreal Engine</span><span>GitHub</span><span>Blender</span><span>Canva</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links" id="social-links" aria-label="外部リンク"></div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading">
+          <div><p class="section-kicker">02 / TECHNOLOGY</p><h2>SKILLS</h2></div>
+          <p class="section-jp">スキル・技術 <span class="heading-note">カードを選択すると詳細を表示します</span></p>
+        </div>
+        <div class="skill-groups" id="skill-groups">
+          <section class="skill-group panel" aria-label="プログラミング言語">
+            <h3><span class="mini-bar"></span>PROGRAMMING</h3>
+            <div class="skill-grid" id="language-skills"></div>
+          </section>
+          <section class="skill-group panel" aria-label="開発ツール">
+            <h3><span class="mini-bar"></span>TOOLS</h3>
+            <div class="skill-grid" id="tool-skills"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section games-section" id="games">
+        <div class="section-heading">
+          <div><p class="section-kicker">03 / SELECTED WORKS</p><h2>GAMES</h2></div>
+          <p class="section-jp">制作作品 <span class="heading-note">企画・実装したゲーム</span></p>
+        </div>
+        <article class="featured-work panel" id="featured-work"></article>
+        <div class="games-grid" id="games-grid" aria-live="polite"></div>
+        <button class="button list-toggle" type="button" data-list-toggle="games" aria-controls="games-grid" aria-expanded="false" hidden>もっと見る ＋</button>
+      </section>
+
+      <section class="section activities-section" id="activities">
+        <div class="section-heading">
+          <div><p class="section-kicker">04 / EXPERIENCE</p><h2>ACTIVITIES</h2></div>
+          <p class="section-jp">活動履歴 <span class="heading-note">課外活動・制作の記録</span></p>
+        </div>
+        <div class="activities-list" id="activities-list" aria-live="polite"></div>
+        <button class="button list-toggle" type="button" data-list-toggle="activities" aria-controls="activities-list" aria-expanded="false" hidden>もっと見る ＋</button>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#top">一匙悠<span class="brand-dot">.</span></a>
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <a href="#profile">PROFILE</a><a href="#skills">SKILLS</a><a href="#games">GAMES</a><a href="#activities">ACTIVITIES</a>
+      </nav>
+      <div class="footer-contact">
+        <span class="eyebrow">CONTACT</span>
+        <a id="footer-email" href="mailto:your-email@example.com">メールで連絡する ↗</a>
+      </div>
+      <p class="copyright">Last Updated2026/12/17<br>© <span id="current-year"></span> Hitosazi_you. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="ページの先頭へ戻る">↑</button>
+
+  <div class="modal" id="detail-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="閉じる" data-close-modal>×</button>
+      <div class="modal-content" id="modal-content"></div>
+    </section>
+  </div>
+</body>
+</html>
