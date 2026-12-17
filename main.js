@@ -277,21 +277,21 @@ const portfolioData = {
     {
       title: "ゲームクリエイター甲子園2026作品更新",
       date: "2026/11/03",
-      image: "images/GameCreator_2026.jpg",
+      image: "images/GnosisWorld_Title.png",
       description: "「GnosisWorld」を更新しました。この更新によって、セーブ機能と敵とのレベル差によって問題の難易度を変更する機能を実装しました。",
       result: "短い期間での機能の実装でしたが、このゲームに入れたい機能を概ね入れられたので、満足のいく出来になりました。入選できるといいなと思います。"
     },
     {
       title: "ゲームクリエイター甲子園2026応募",
       date: "2026/10/15",
-      image: "images/GameCreator_2026.jpg",
+      image: "images/GnosisWorld_Title.png",
       description: "ゲームクリエイター甲子園2026に「GnosisWorld」を応募しました。",
       result: "前年度よりもクオリティの高いゲームを応募することができました。締め切りまでまだまだあるため、追加機能を実装したいです。"
     },
     {
       title: "SapporoGameCamp2026 高校生向けセッションにゲームを出展",
       date: "2026/10/10",
-      image: "images/SapporoGameCamp.jpg",
+      image: "images/GnosisWorld_Poster.png",
       description: "北海道ハイテクノロジー専門学校としてゲームの体験ブースを設置し、「GnosisWorld」を出展しました。",
       result: "大人も子供も楽しんで遊んでくれたのがうれしく、ゲームの難易度も丁度いい難易度設定にできていたのではないかと思います。"
     },
@@ -312,14 +312,14 @@ const portfolioData = {
     {
       title: "Unityroom 1週間ゲームジャム(お題：しろ)参加",
       date: "2026/07/26~2026/08/02",
-      image: "images/Unityroom_Gamejam.jpg",
+      image: "images/Sassiro_Title.png",
       description: "Unityroomで行われた1週間ゲームジャムに3人チームで参加し、「察　し　ろ」を制作しました。",
       result: "初めてチームで1週間ゲームジャムに参加しました。しかし、データの受け渡しに時間を要してしまったため、データのやり取りをどうするか事前に決めておけばよかったなと思いました。"
     },
     {
       title: "Unityroom 1週間ゲームジャム(お題：うら)参加",
       date: "2026/03/15~2026/03/22",
-      image: "images/Unityroom_Gamejam.jpg",
+      image: "images/Urabouei_Title.png",
       description: "Unityroomで行われた1週間ゲームジャムに個人で参加し、「岸浦防衛前線」を制作しました。",
       result: "前回以上に行うことが多く、全部は完成しないままの投稿になってしまいました。ゲームの規模をもう少し考えたほうがよかったなと感じました。"
     },
@@ -340,14 +340,14 @@ const portfolioData = {
     {
       title: "Unityroom 1週間ゲームジャム(お題：もうひとつ)参加",
       date: "2025/12/21~2025/12/28",
-      image: "images/Unityroom_Gamejam.jpg",
+      image: "images/Mouhitotu_Title.png",
       description: "Unityroomで行われた1週間ゲームジャムに個人で参加し、「毛皮突」を制作しました。",
       result: "初めて1週間ゲームジャムに参加しました。想像以上に忙しく、大変でしたが、たくさんの方から楽しいと評価をいただいて、作ってよかったなと感じました。"
     },
     {
       title: "ゲームクリエイター甲子園2025応募",
       date: "2025/11/06",
-      image: "images/GameCreator_2025.png",
+      image: "images/Ikejigo_Title.png",
       description: "ゲームクリエイター甲子園2025に「いっけなーい地獄地獄~巨人JKの鬼畜通学路~」を応募しました。",
       result: "結果は落選でしたが、限られた時間の中で面白く作ることを考えてできたと思います。"
     },
